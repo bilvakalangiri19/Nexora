@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+/* HOMEPAGE LAYOUT */
+
+.homepage-page {
+    min-height: calc(100vh - 84px);
+    display: flex;
+    flex-direction: column;
+}
+
+.homepage-page footer {
+    margin-top: auto;
+}
